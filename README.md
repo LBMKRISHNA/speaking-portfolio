@@ -21,6 +21,7 @@ A curated collection of conference talks, keynotes, podcasts and webinars spanni
 
 | Year | Conference | Talk Title | Deck | Recording |
 |------|-----------|------------|------|-----------|
+| 2026 | Cloud Native AI Summit APAC (FOST Australia), Melbourne | Who's Accountable When the Agent Gets It Wrong? | [Deck](decks/CNAIS-Melbourne-2026-Whos-Accountable-KN-BMK.pdf) | — |
 | 2024 | KubeDay Australia | Engineering Success Through Platform Engineering | [Deck](decks/KubeDay%20Australia%202024%20-EngineeringSuccess-KN-BMK.pptx) | [YouTube](https://www.youtube.com/watch?v=AthNAz8BZSU&list=PLj6h78yzYM2NLF7PEjUu4YID_yct9hKz8&index=4) |
 | 2024 | All Day DevOps (ADDO) | Engineering Success — Lessons from the Trenches | [Deck](decks/ADDO-2024-Engineering-Success-BMK.pptx) | — |
 | 2024 | TechStrong Con | Architecting for Digital Platforms | [Deck](decks/BMK-TechStrong-DigitalTransformation-v3.pptx) | — |
@@ -35,6 +36,7 @@ A curated collection of conference talks, keynotes, podcasts and webinars spanni
 
 | Year | Conference | Talk Title | Deck | Recording |
 |------|-----------|------------|------|-----------|
+| 2026 | Agentic Engineering Day New Zealand, Auckland | Your Agent Isn't Broken. The Internet Is. | [Deck](decks/AgenticEngineeringDay-NZ-2026-Your-Agent-Isnt-Broken-BMK.pdf) | — |
 | 2023 | All Day DevOps (ADDO) | CI/CD Culture — Breaking the Silos | [Deck](decks/ADDO_2023_PPT_-Culture_%20BMK.pptx.pptx) | — |
 | 2022 | All Day DevOps (ADDO) | CI/CD Culture | — | — |
 | 2022 | DevOps Enterprise Summit Las Vegas | A DevOps Mario Developer Game Challenge with GRC (Lightning Talk) | — | — |
@@ -94,7 +96,7 @@ A curated collection of conference talks, keynotes, podcasts and webinars spanni
 
 | Year | Title | Link |
 |------|-------|------|
-| 2021 | Book Chapter — *Speed and Stability: Redefining IT with DevOps* (60 Years of Tech in New Zealand) | [Read](https://bmk.nz/2021/12/21/speed-and-stability-redefining-it-with-devops-from-yesterday-to-tomorrow-60-years-of-tech-in-new-zealand%ef%bf%bc/) |
+| 2021 | Book Chapter — *Speed and Stability: Redefining IT with DevOps* (60 Years of Tech in New Zealand) | [Read](https://history.itp.nz/part-1/lakshminarayan.html) |
 
 ---
 
